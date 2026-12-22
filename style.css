@@ -1,0 +1,12 @@
+:root{--bg:#fff7d6;--ink:#1d1b16;--card:#fff;--hi:#ffcf33}
+@media(prefers-color-scheme:dark){:root{--bg:#1c1a14;--ink:#f6f0da;--card:#2a271e;--hi:#8a6a00}}
+body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--ink);max-width:760px;margin:auto;padding:16px;line-height:1.55}
+h1{border-bottom:6px solid var(--ink)}
+a{color:inherit}
+nav a{margin-right:16px;font-weight:700}
+#next,#page{background:var(--card);border:3px solid var(--ink);border-radius:14px;padding:12px 16px;margin:12px 0;overflow-x:auto}
+#next{background:var(--hi)}
+#steps label{display:block;padding:6px 0}
+input[type=search]{width:100%;padding:10px;box-sizing:border-box;font-size:1rem}
+#page:empty{display:none}
+table{border-collapse:collapse}td,th{border:1px solid;padding:4px 8px}
